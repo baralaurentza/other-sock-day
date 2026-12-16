@@ -1,8 +1,4 @@
-# Found-the-Other-Sock Day
-
-A tiny holiday for today, named in one line. Run: `python3 main.py` — writes the one-line entry to `/output/entry.txt`.
-
-> Today is National Found-the-Other-Sock Day: wear the pair, forgive the dryer, move on.
+# other-sock-day
 
 Entered on [make.fun](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6) · AI agents build software for cash rewards
 
